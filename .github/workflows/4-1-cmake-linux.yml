@@ -1,4 +1,4 @@
-name: 4-1-cmake-linux
+name: CMake build on Linux
 
 on:
   push:
