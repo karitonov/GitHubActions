@@ -27,7 +27,7 @@ jobs:
       - name: Build
         working-directory: build # buildディレクトリに移動して下記コマンドを実行
         run: |
-          msbuild PointExample.sln -t:rebuild -verbosity:diag -property:Configuration=Release
+          msbuild PointExample.slnx -t:rebuild -verbosity:diag -property:Configuration=Release
 
       # 成果物をアップロード
       - name: Archive app
