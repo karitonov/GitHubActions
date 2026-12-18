@@ -12,4 +12,5 @@ int main() {
   std::cout << (p2.length() == 5.0) << '\n';
   std::cout << (p2.manhattanDistance() == 7) << '\n';
   std::cout << (Point::All(3) == Point{3, 3}) << '\n';
+  std::cout << "Zero: " << (Point::Zero() == Point{0, 0}) << '\n';
 }
