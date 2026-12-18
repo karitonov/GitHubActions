@@ -9,7 +9,7 @@ on:
       - '**/*.h'
       - '**/*.hpp'
 env:
-  CLANG_FORMAT_VERSION: 15 # バージョンを変更しやすいように環境変数にする
+  CLANG_FORMAT_VERSION: 18 # バージョンを変更しやすいように環境変数にする
 
 jobs:
   # プルリクエストの差分ファイルから clang-format したいパスを取得
