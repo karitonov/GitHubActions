@@ -56,7 +56,7 @@ jobs:
           echo "${TARGET_FILES}" | xargs "clang-format-${CLANG_FORMAT_VERSION}" -i
       # 指定のファイルをコミットするアクションを使用
       - name: Commit changes
-        uses: suzuki-shunsuke/commit-action@main
+        uses: suzuki-shunsuke/commit-action@v1.1.0
         with:
           commit_message: "Apply clang-format-${{ env.CLANG_FORMAT_VERSION }}"
           files: ${{ env.TARGET_FILES }}
