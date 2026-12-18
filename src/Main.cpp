@@ -3,6 +3,7 @@
 
 using namespace myLibrary; // NOLINT
 
+// 各行の先頭のラベルは、何を確認した結果かを示す。
 int main() {
   const Point p1{1, 2};
   const Point p2{3, 4};
