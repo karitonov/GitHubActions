@@ -441,3 +441,6 @@ Self/Bricks/App/engine/
 Self/Bricks/App/example/
 Self/Bricks/App/*.exe
 .vscode/settings.json
+
+# CMake のビルド出力
+/build/
