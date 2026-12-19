@@ -24,4 +24,5 @@ jobs:
         run: cmake --build build --target point-test
       # CTest でテストを実行
       - name: Test
+        working-directory: build
         run: ctest --verbose # 詳細ログを出力
