@@ -22,6 +22,7 @@ jobs:
       - name: Build
         run: cmake --build build --target point-test
       - name: Test
+        working-directory: build
         run: ctest --verbose
       - name: Junit Report
         uses: dorny/test-reporter@v3
