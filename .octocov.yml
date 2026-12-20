@@ -1,7 +1,7 @@
 coverage:
   # acceptable: 90%
   paths:
-    - coverage.info
+    - lcov.info
 codeToTestRatio:
   # acceptable: current >= 1.2 && diff >= 0.0
   code:
