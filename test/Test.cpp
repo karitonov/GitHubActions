@@ -14,3 +14,14 @@ TEST_CASE("lengthSq") {
     CHECK(p.lengthSq<int>() == 169);
   }
 }
+
+TEST_CASE("manhattanDistance") {
+  SUBCASE("正の座標") {
+    const Point p{3, 4};
+    CHECK(p.manhattanDistance() == 7);
+  }
+  SUBCASE("負の座標") {
+    const Point p{-3, -4};
+    CHECK(p.manhattanDistance() == 7);
+  }
+}
