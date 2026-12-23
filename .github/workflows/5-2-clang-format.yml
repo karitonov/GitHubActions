@@ -41,7 +41,7 @@ jobs:
     env:
       TARGET_FILES: ${{ needs.prepare.outputs.files }}
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
         with:
           # 変更をコミットするためプルリクエストをしたブランチを指定
           ref: "${{ github.head_ref }}"
