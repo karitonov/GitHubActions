@@ -12,7 +12,7 @@ jobs:
       # プルリクエストにレビューするためのトークンを環境変数で教える
       GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
       - uses: cpp-linter/cpp-linter-action@v2
         with:
           version: 18 # clang のバージョン
