@@ -32,7 +32,7 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
       - name: Setup Pages
-        uses: actions/configure-pages@v5
+        uses: actions/configure-pages@v6
       # Doxygen でドキュメント生成するステップを追加
       - name: Create Doxygen documents
         uses: mattnotmitt/doxygen-action@v1
